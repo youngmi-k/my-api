@@ -1,5 +1,5 @@
-@BASE_URL = http://localhost:8081
-@END_POINT = /subscriptions
+@BASE_URL = https://my-api-9zhs.onrender.com/
+@END_POINT = /todos
 
 ### cors 테스트
 GET {{BASE_URL}}/api/hello
