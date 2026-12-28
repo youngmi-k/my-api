@@ -1,0 +1,54 @@
+@BASE_URL = http://localhost:8081
+@END_POINT = /subscriptions
+
+### cors 테스트
+GET {{BASE_URL}}/api/hello
+
+###
+
+### 전체 목록 조회
+GET {{BASE_URL}}{{END_POINT}}
+
+### 전체 목록 조회 (쿼리스트링)
+GET {{BASE_URL}}{{END_POINT}}?cycle=monthly&minPrice=10000
+
+###
+
+### 특정 데이터 조회
+GET {{BASE_URL}}{{END_POINT}}/4
+
+
+
+
+
+
+
+
+
+
+###
+
+### 새 아티클 추가
+POST {{BASE_URL}}/articles
+Content-Type: application/json
+
+{
+  "image": "https://example.com/...",
+  "content": "게시글 내용입니다.ym",
+  "title": "게시글 제목입니다.ym"
+}
+
+###
+
+### 아티클 수정 (타이틀 수정)
+PATCH {{BASE_URL}}/articles/7548
+Content-Type: application/json
+
+{
+  "title": "제목 수정 ym"
+}
+
+###
+
+### 아티클 삭제
+DELETE {{BASE_URL}}/articles/7548
