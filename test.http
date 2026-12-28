@@ -1,11 +1,5 @@
-@BASE_URL = https://my-api-9zhs.onrender.com/
+@BASE_URL = https://my-api-9zhs.onrender.com
 @END_POINT = /todos
-
-### cors 테스트
-GET {{BASE_URL}}/api/hello
-
-###
-
 ### 전체 목록 조회
 GET {{BASE_URL}}{{END_POINT}}
 

@@ -2,6 +2,7 @@ import dotenv from 'dotenv';
 import express from 'express';
 import connectDB from './db.js';
 import cors from 'cors';
+import Todo from './models/Todo.js';
 
 dotenv.config(); // .env 파일 로드 (맨 먼저!)
 
